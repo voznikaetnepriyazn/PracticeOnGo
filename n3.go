@@ -11,7 +11,12 @@ func NotExceedN(n int) int {
 		b := strconv.Itoa(a)
 		for _, c := range b {
 			d := int(c - '0') //d := strconv.Atoi(c)
-			if a%d != 0 || d == 0 {
+			if d == 0 {
+				flag = false
+				break
+			}
+
+			if a%d != 0 {
 				flag = false
 				break
 			}

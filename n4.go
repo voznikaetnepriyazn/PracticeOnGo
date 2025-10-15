@@ -1,7 +1,15 @@
 package main
 
 func IsSimple(n int) bool {
-	return n%n == 0
+	if n == 1 {
+		return true
+	}
+	for i := 2; i*i <= n; i++ {
+		if n%i == 0 {
+			return false
+		}
+	}
+	return true
 }
 
 func ThreeDigitNumber() []int {
